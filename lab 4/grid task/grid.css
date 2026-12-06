@@ -1,0 +1,58 @@
+#whole-page
+{
+display:grid;
+grid-template-columns: 20% 80%;
+height:100vh;
+}
+#left-part
+{
+display:grid;
+background-color:white;
+display:grid;
+justify-items:center;
+grid-template-rows: .5fr 1fr ;
+
+}
+
+
+#right-part
+{
+    display:grid;
+    grid-template-rows: .4fr 4fr;
+    background-color:rgb(193, 193, 58);
+
+
+}
+nav{
+    display:grid;
+    grid-template-columns:repeat(4,25%);
+    justify-items:center;
+    align-items:center;
+    background-color:green;
+    height: 7vh;
+}
+
+.nav-element{
+
+    color : white ;
+    font-weight:bold;
+
+    
+}
+#images
+{
+display:grid;
+grid-template-columns:repeat(4,25%);
+
+}
+#chelea-images{
+width:100%;
+height:100%;
+
+}
+
+
+.left-about-elements{
+    color: gray;
+    font-weight:bold;
+}
